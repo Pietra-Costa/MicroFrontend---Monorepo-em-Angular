@@ -5,7 +5,7 @@ module.exports = withModuleFederationPlugin({
   name: 'mfe-app',
 
   exposes: {
-    './Component': './projects\mfe-app\src\app\app.component.ts',
+    './ProfileModule': './projects/mfe-app/src/app/profile/profile.module.ts',
   },
 
   shared: {
