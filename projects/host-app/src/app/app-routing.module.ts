@@ -11,10 +11,10 @@ const routes: Routes = [
   {
     path: 'profile',
     loadChildren: () => loadRemoteModule({
-      remoteEntry: 'http://localhost:3000/remoteEntry.js',
-      remoteName: 'mfe-app',
+      type: 'module',
+      remoteEntry: 'http://localhost:4300/remoteEntry.js',
       exposedModule: './ProfileModule'
-    }).then((m) => m.ProfileModule).catch(err => console.log(err))
+    }).then((m) => m.ProfileModule)
   }
 ];
 
