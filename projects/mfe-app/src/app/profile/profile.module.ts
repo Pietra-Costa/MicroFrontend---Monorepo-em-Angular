@@ -1,6 +1,8 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ProfileComponent } from './profile.component';
+import { RouterModule } from '@angular/router';
+import { BrowserModule } from '@angular/platform-browser';
 
 
 
@@ -9,7 +11,14 @@ import { ProfileComponent } from './profile.component';
     ProfileComponent
   ],
   imports: [
-    CommonModule
+    CommonModule,
+    BrowserModule,
+    RouterModule.forChild([
+      {
+        path: '',
+        component: ProfileComponent
+      }
+    ])
   ]
 })
 export class ProfileModule { }
